@@ -1,0 +1,16 @@
+body {
+    font-family: Arial;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;   /* center horizontally */
+    align-items: center;       /* center vertically */
+    height: 80vh;             /* full screen height */
+    margin: 0;
+}
+
+form {
+    border: 1px solid #000000;
+    padding: 20px 30px;
+    border-radius: 10px;
+    background-color: #ffffff;
+}
